@@ -1,6 +1,6 @@
 # Predicting Provincial GDP in Argentina using Random Forest
 
-## Project Overview
+## 📊 Project Overview
 
 This project explores the relationship between **economic performance and social indicators** across provinces in Argentina.
 
@@ -13,7 +13,7 @@ The goal is to analyze whether these social indicators can help explain variatio
 
 ---
 
-## Objective
+## 🎯 Objective
 
 To build a predictive model that estimates **provincial GDP levels** based on:
 
@@ -43,7 +43,7 @@ Each observation represents a province.
 
 ---
 
-## Methodology
+## 🛠 Methodology
 
 The project follows a standard machine learning workflow:
 
@@ -78,7 +78,7 @@ Model performance was evaluated using common regression metrics such as:
 
 ---
 
-## Technologies Used
+## 📎 Technologies Used
 
 - Python
 - Pandas
@@ -89,7 +89,7 @@ Model performance was evaluated using common regression metrics such as:
 
 ---
 
-## Key Skills Demonstrated
+## 💡 Key Skills Demonstrated
 
 - Data cleaning and preprocessing
 - Exploratory data analysis
@@ -100,7 +100,16 @@ Model performance was evaluated using common regression metrics such as:
 
 ---
 
-## Author
+## 🚀 Results & Insights
+
+
+The Random Forest model provides an estimate of how variations in poverty and educational dropout rates are associated with differences in provincial GDP levels.
+
+While this model is not intended for causal inference, it highlights how **machine learning techniques can be used to explore relationships between economic and social indicators**.
+
+---
+
+## 👤 Author
 
 Agus Gleria
 
